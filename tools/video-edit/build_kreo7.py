@@ -42,7 +42,7 @@ def card(lines, y, fnt, pad=(54,30), gap=10, radius=40):
         yy+=lh+gap
     return shadow_layer(img,blur=22,alpha=90,off=(0,10))
 
-card([[('Дзвінок клієнтці:',DARK)],[('прийшла ',DARK),('децизія',ORANGE)]], 26, font('ExtraBold',68)).save('ov/hook.png')
+card([[('Дзвінок клієнтці:',DARK)],[('прийшла ',DARK),('децизія',ORANGE)]], 320, font('ExtraBold',68)).save('ov/hook.png')
 
 def phone_pill(y):
     pf=font('Bold',50); lf=font('SemiBold',30)
@@ -54,7 +54,7 @@ def phone_pill(y):
     dr.text(((W-lw)/2,y+22),lab,font=lf,fill=ACC)
     dr.text(((W-tw)/2,y+62),num,font=pf,fill=WHITE)
     return shadow_layer(img,blur=20,alpha=70,off=(0,8))
-phone_pill(68).save('ov/phone.png')
+phone_pill(330).save('ov/phone.png')
 
 # субтитры: (слова со временем старта, конец фразы, говорящий)
 CH=[([('Получили',29.40),('вам',30.12),('децизію',30.32),('сьогодні!',30.90)],31.38,'M'),
@@ -69,7 +69,7 @@ CH=[([('Получили',29.40),('вам',30.12),('децизію',30.32),('с�
     ([('Я',69.44),('вас',69.62),('поздравляю!',69.80)],70.62,'M'),
     ([('Дякую',74.62),('вам',74.80),('за',75.00),('допомогу!',75.26)],75.95,'C')]
 cf=font('ExtraBold',80); labf=font('SemiBold',30)
-CAP_Y=1660
+CAP_Y=1300
 def cap_img(words,hi,spk):
     img=Image.new('RGBA',(W,H),(0,0,0,0)); dr=ImageDraw.Draw(img)
     sp=dr.textlength(' ',font=cf); ws=[dr.textlength(w,font=cf) for w,_ in words]
