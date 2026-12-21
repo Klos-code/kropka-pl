@@ -171,6 +171,24 @@
     .process-step h3 { font-size: 15px; font-weight: 600; color: var(--text-bright); margin-bottom: 12px; line-height: 1.3; letter-spacing: -0.01em; }
     .process-step p { font-size: 13px; line-height: 1.75; color: var(--muted); }
 
+    /* ── RESULTS ── */
+    .results { background: var(--surface); padding: 110px 0; border-top: 1px solid var(--border); }
+    .results h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 700; letter-spacing: -0.03em; color: var(--text-bright); line-height: 1.1; margin-bottom: 18px; }
+    .results h2 .accent { color: var(--gold); }
+    .results-lead { font-size: 15px; line-height: 1.7; color: var(--muted); max-width: 620px; margin-bottom: 48px; }
+    .results-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 720px; margin: 0 auto 40px; }
+    .result-card { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(201,169,110,0.35); background: #141e18; box-shadow: 0 0 12px rgba(201,169,110,0.2), 0 0 30px rgba(201,169,110,0.08); }
+    .result-card img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 75%; display: block; }
+    .result-card figcaption { padding: 14px 18px; font-size: 13px; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .result-card figcaption::before { content: '✓'; color: var(--gold); font-weight: 700; }
+    .results-reviews { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 860px; margin: 0 auto 40px; }
+    .review-card { margin: 0; background: var(--gold-dim); border: 1px solid rgba(201,169,110,0.2); border-radius: 12px; padding: 24px 26px; }
+    .review-card blockquote { margin: 0 0 14px; font-size: 15px; line-height: 1.65; color: var(--text-bright); font-style: italic; font-weight: 300; }
+    .review-card figcaption { font-size: 12px; color: var(--muted); letter-spacing: 0.02em; }
+    .review-card .stars { color: var(--gold); letter-spacing: 2px; margin-right: 6px; }
+    .results-cta { text-align: center; }
+    .results-cta a { display: inline-block; }
+
     /* ── VALUES / ABOUT ── */
     .values { background: var(--surface); padding: 110px 0; border-top: 1px solid var(--border); }
     .values-header { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; margin-bottom: 72px; }
@@ -282,6 +300,9 @@
       .service-card.open .service-body { max-height: 600px; padding: 0 24px 24px; }
       .process-grid { grid-template-columns: 1fr; }
       .values-grid { grid-template-columns: 1fr; }
+      .results-grid { gap: 10px; }
+      .result-card figcaption { padding: 10px 12px; font-size: 11px; line-height: 1.35; }
+      .results-reviews { grid-template-columns: 1fr; }
       .about-photo-wrap { max-width: none; margin-bottom: 32px; }
       .about-photo { height: 260px; object-position: center 20%; }
       .form-row { grid-template-columns: 1fr; }
@@ -526,6 +547,26 @@
 <p data-i="p4_p">Подаём в urząd, обновляем документы, сообщаем о смене адреса или цели побыта, пишем prośby, ponaglenia i skargi.</p>
 </div>
 </div>
+</div>
+</section>
+<!-- RESULTS -->
+<section class="results" id="results">
+<div class="container">
+<div class="section-label reveal">
+<div class="section-label-line"></div>
+<span class="section-label-text">Результаты</span>
+</div>
+<h2 class="reveal reveal-delay-1">Карты уже <span class="accent">в руках</span><br/>наших клиентов.</h2>
+<p class="results-lead reveal reveal-delay-2">Настоящие клиенты Kropka PL у Śląski Urząd Wojewódzki в Катовице — в день получения карты побыту.</p>
+<div class="results-grid">
+<figure class="result-card reveal"><img alt="Клиент Kropka PL с полученной картой побыту у Śląski Urząd Wojewódzki в Катовице" height="1200" loading="lazy" src="/img/result-1.jpg" width="900"/><figcaption>Карта побыту получена · декабрь 2026</figcaption></figure>
+<figure class="result-card reveal reveal-delay-1"><img alt="Клиент Kropka PL с полученной картой побыту у Śląski Urząd Wojewódzki в Катовице" height="1200" loading="lazy" src="/img/result-2.jpg" width="900"/><figcaption>Карта побыту получена · декабрь 2026</figcaption></figure>
+</div>
+<div class="results-reviews">
+<figure class="review-card reveal"><blockquote>«Нарешті отримав decyzję (рішення) по карті побуту, на яке чекав три роки. З початку праці з дівчатами пройшов всього один місяць. Всім рекомендую!»</blockquote><figcaption><span class="stars">★★★★★</span>Андрей Т. · отзыв в Google</figcaption></figure>
+<figure class="review-card reveal reveal-delay-1"><blockquote>«Девочки всегда на связи, ездили ко мне на работу, чтобы обсудить загвоздки в документах с моим работодателем. Пусть у всех получится легко и быстро получить документы, как это получилось у нас благодаря Виктории и Ирине.»</blockquote><figcaption><span class="stars">★★★★★</span>Lana · отзыв в Google</figcaption></figure>
+</div>
+<div class="results-cta reveal"><a class="btn-cta" href="tel:+48539408468">Позвоните: +48 539 408 468</a></div>
 </div>
 </section>
 <!-- VALUES -->
