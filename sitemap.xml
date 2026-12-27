@@ -65,4 +65,16 @@
     <lastmod>2026-08-25</lastmod>
     <priority>0.2</priority>
   </url>
+  <url>
+    <loc>https://kropkapl.com/karta-pobytu-katowice/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kropkapl.com/karta-pobytu-katowice/"/><xhtml:link rel="alternate" hreflang="uk" href="https://kropkapl.com/ua/karta-pobytu-katowice/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kropkapl.com/karta-pobytu-katowice/"/>
+  </url>
+  <url>
+    <loc>https://kropkapl.com/ua/karta-pobytu-katowice/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kropkapl.com/karta-pobytu-katowice/"/><xhtml:link rel="alternate" hreflang="uk" href="https://kropkapl.com/ua/karta-pobytu-katowice/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kropkapl.com/karta-pobytu-katowice/"/>
+  </url>
 </urlset>
