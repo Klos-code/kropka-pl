@@ -176,7 +176,7 @@
     .results h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 700; letter-spacing: -0.03em; color: var(--text-bright); line-height: 1.1; margin-bottom: 18px; }
     .results h2 .accent { color: var(--gold); }
     .results-lead { font-size: 15px; line-height: 1.7; color: var(--muted); max-width: 620px; margin-bottom: 48px; }
-    .results-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 720px; margin: 0 auto 40px; }
+    .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1040px; margin: 0 auto 40px; }
     .result-card { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(201,169,110,0.35); background: #141e18; box-shadow: 0 0 12px rgba(201,169,110,0.2), 0 0 30px rgba(201,169,110,0.08); }
     .result-card img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 75%; display: block; }
     .result-card figcaption { padding: 14px 18px; font-size: 13px; color: var(--text); display: flex; align-items: center; gap: 8px; }
@@ -301,7 +301,8 @@
       .service-card.open .service-body { max-height: 600px; padding: 0 24px 24px; }
       .process-grid { grid-template-columns: 1fr; }
       .values-grid { grid-template-columns: 1fr; }
-      .results-grid { gap: 10px; }
+      .results-grid { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 6px; margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
+      .results-grid .result-card { flex: 0 0 72%; scroll-snap-align: center; }
       .result-card figcaption { padding: 10px 12px; font-size: 11px; line-height: 1.35; }
       .results-reviews { grid-template-columns: 1fr; }
       .about-photo-wrap { max-width: none; margin-bottom: 32px; }
@@ -563,6 +564,7 @@
 <div class="results-grid">
 <figure class="result-card reveal"><img alt="Клиент Kropka PL с полученной картой побыту у Śląski Urząd Wojewódzki в Катовице" height="1200" loading="lazy" src="/img/result-1.jpg" width="900"/><figcaption>Карта побыту получена · декабрь 2026</figcaption></figure>
 <figure class="result-card reveal reveal-delay-1"><img alt="Клиент Kropka PL с полученной картой побыту у Śląski Urząd Wojewódzki в Катовице" height="1200" loading="lazy" src="/img/result-2.jpg" width="900"/><figcaption>Карта побыту получена · декабрь 2026</figcaption></figure>
+<figure class="result-card reveal reveal-delay-2"><img alt="Клиентка Kropka PL с полученной картой побыту у Śląski Urząd Wojewódzki в Катовице" height="1200" loading="lazy" src="/img/result-3.jpg" width="900"/><figcaption>Карта побыту получена · декабрь 2026</figcaption></figure>
 </div>
 <div class="results-reviews">
 <figure class="review-card reveal"><blockquote>«Нарешті отримав decyzję (рішення) по карті побуту, на яке чекав три роки. З початку праці з дівчатами пройшов всього один місяць. Всім рекомендую!»</blockquote><figcaption><span class="stars">★★★★★</span>Андрей Т. · отзыв в Google</figcaption></figure>
